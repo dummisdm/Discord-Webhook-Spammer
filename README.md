@@ -1,5 +1,5 @@
-# Discord Webhook Sender
-A simple command-line Python script for sending messages through a Discord Webhook.
+# Discord Webhook Spammer
+A simple command-line Python script for spamming messages through a Discord Webhook.
 
 ## How It Works
 The script interactively prompts for the webhook URL, message, number of sends (`1`–`5000`), minimum interval (`0.1s`), and optional username/avatar, shows a summary, and sends the messages after confirmation.
