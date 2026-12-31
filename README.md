@@ -17,7 +17,7 @@ The script interactively prompts for the webhook URL, message, number of sends (
 - `requests` library
 
 ## Installation
-1. Download **`sender.py`** (or `spammer.py`, if that is how you name the file in your repository).
+1. Download **`spammer.py`**.
 2. Open your terminal and navigate to the folder containing the script:
    - **Windows (CMD / PowerShell):**
      ```powershell
