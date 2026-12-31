@@ -20,5 +20,5 @@ The script interactively prompts for the webhook URL, message, number of sends (
 ## Installation
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/username/discord-webhook-sender.git](https://github.com/username/discord-webhook-sender.git)
-   cd discord-webhook-sender
+   git clone [https://github.com/dummisdm/discord-webhook-spammer.git](https://github.com/dummisdm/discord-webhook-spammer.git)
+   cd discord-webhook-spammer
