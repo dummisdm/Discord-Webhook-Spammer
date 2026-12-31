@@ -1,7 +1,6 @@
 # Discord Webhook Sender
 A simple command-line Python script for sending messages through a Discord Webhook.
 
-
 ## How It Works
 The script interactively prompts for the webhook URL, message, number of sends (`1`–`5000`), minimum interval (`0.1s`), and optional username/avatar, shows a summary, and sends the messages after confirmation.
 
@@ -18,7 +17,16 @@ The script interactively prompts for the webhook URL, message, number of sends (
 - `requests` library
 
 ## Installation
-1. Clone this repository:
+1. Download **`sender.py`** (or `spammer.py`, if that is how you name the file in your repository).
+2. Open your terminal and navigate to the folder containing the script:
+   - **Windows (CMD / PowerShell):**
+     ```powershell
+     cd C:\path\to\folder
+     ```
+   - **macOS / Linux:**
+     ```bash
+     cd /path\to\folder
+     ```
+3. Install the required dependency:
    ```bash
-   git clone [https://github.com/dummisdm/discord-webhook-spammer.git](https://github.com/dummisdm/discord-webhook-spammer.git)
-   cd discord-webhook-spammer
+   pip install requests
